@@ -26,4 +26,4 @@
 
 ### Does your application utilize other third-party auth services or connections? If so, which, and why?
 
-`Kurisu is fully open source and licensed under the GNU General Public`
+`Kurisu is fully open source and licensed under the GNU General Public License v3.0`
