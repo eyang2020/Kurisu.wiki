@@ -7,3 +7,19 @@ Welcome to the Kurisu wiki!
 * [Permissions](https://github.com/eyang2020/Kurisu/wiki/Permissions)
 * [Local Setup](https://github.com/eyang2020/Kurisu/wiki/Local-Setup)
 * [Information on Data Collection & Infrastructure](https://github.com/eyang2020/Kurisu/wiki/Information-on-Data-Collection-&-Infrastructure)
+
+## Kurisu
+Kurisu is a Discord bot that integrates Reddit, AniList, a virtual economy, and more into your server!
+
+* [Vote for Kurisu on top.gg](https://top.gg/bot/821852263894089788)
+* [Invite Kurisu or join the support server](https://kurisubot.github.io/)
+
+## Tools
+* discord.py
+* Reddit API
+* AniList API
+* MyAnimeList API
+* osu! API
+
+## Contributions
+Contributions are welcomed and encouraged!
