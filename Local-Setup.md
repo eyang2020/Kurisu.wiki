@@ -1,1 +1,0 @@
-Local setup of Kurisu is a simple process, and if you are already familiar with the tools used, it may be even easier. If you require any clarifications in setting up the bot, feel free to send me an email.
