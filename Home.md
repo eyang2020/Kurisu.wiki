@@ -14,6 +14,7 @@ Collect upa, share anime memes, and enhance your Karuta experience!
 
 [![Discord Bots](https://top.gg/api/widget/821852263894089788.svg)](https://top.gg/bot/821852263894089788)
 * [Vote for Kurisu on top.gg](https://top.gg/bot/821852263894089788)
+* [Check out Kurisu on discord.bots.gg](https://discord.bots.gg/bots/821852263894089788)
 * [Invite Kurisu or join the support server](https://kurisubot.github.io/)
 
 ## Tools
