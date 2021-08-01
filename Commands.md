@@ -62,9 +62,25 @@ See the [quick start](https://github.com/eyang2020/Kurisu/wiki/Quick-Start) to g
 
 Kurisu further enhances Karuta gameplay by providing the following features: 
 * Max Effort Calculator
+<img src="https://imgur.com/ixB0034.png" width="400px"/>
+<br/><br/>
+
 * Uninjured Effort Calculator
+<img src="https://imgur.com/OteEgX8.png" width="400px"/>
+<br/><br/>
+
 * Server Drop Notifier
+<img src="https://imgur.com/xMNIVMd.png" width="400px"/>
+<br/><br/>
+
+Kurisu will ping you upon a drop due to server activity.
+Use `serverdropadd` and `serverdropremove` depending on whether you wish to be pinged or not
+
+*this feature is server-specific*
+<br/><br/>
+
 * Pog Drop System
+<img src="https://imgur.com/xMNIVMd.png" width="400px"/>
 
 *these events are not associated with any commands and will be invoked when certain conditions are met*
 
