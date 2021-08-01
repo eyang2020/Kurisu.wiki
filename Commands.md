@@ -32,7 +32,7 @@ See the [quick start](https://github.com/eyang2020/Kurisu/wiki/Quick-Start) to g
 `blush`
 `nom`
 `dance`
-`cringe`
+`cringe` shows a gif of an action portrayed anime-style
 * `bully`
 `cuddle`
 `hug`
@@ -41,7 +41,8 @@ See the [quick start](https://github.com/eyang2020/Kurisu/wiki/Quick-Start) to g
 `bonk`
 `yeet`
 `poke`
-`wave`
+`wave` similar to above action commands, but can be applied to a `user` \
+if no user is specified, Kurisu will perform the action on you
 
 ## Memes<a name="memes"></a>
 * `animeme` retrieve an anime-meme from Reddit
