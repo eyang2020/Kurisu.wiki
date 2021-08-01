@@ -60,6 +60,14 @@ See the [quick start](https://github.com/eyang2020/Kurisu/wiki/Quick-Start) to g
 * `serverdropadd` turn on notifications for server drops
 * `serverdropremove` turn off notifications for server drops
 
+Kurisu further enhances Karuta gameplay by providing the following features: 
+* Max Effort Calculator
+* Uninjured Effort Calculator
+* Server Drop Notifier
+* Pog Drop System
+
+*these events are not associated with any commands and will be invoked when certain conditions are met*
+
 ## osu!<a name="osu"></a>
 * `setprofile [username]` set your osu! profile (required to use `osu` command)
 * `osu` shows your osu! statistics
