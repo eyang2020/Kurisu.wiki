@@ -9,7 +9,8 @@ Welcome to the Kurisu wiki!
 * [Information on Data Collection & Infrastructure](https://github.com/eyang2020/Kurisu/wiki/Information-on-Data-Collection-&-Infrastructure)
 
 ## Kurisu
-Kurisu is a Discord bot that integrates Reddit, AniList, a virtual economy, and more into your server!
+Kurisu is a Discord bot that integrates Reddit, AniList, a virtual economy, and more into your server! \
+Collect upa, share anime memes, and enhance your Karuta experience!
 
 [![Discord Bots](https://top.gg/api/widget/821852263894089788.svg)](https://top.gg/bot/821852263894089788)
 * [Vote for Kurisu on top.gg](https://top.gg/bot/821852263894089788)
