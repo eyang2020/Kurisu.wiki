@@ -2,14 +2,29 @@ Commands begin with the prefix `k*`.
 
 When invoking a command, do not include the brackets `[]`.
 
-If a command is not working it may be that the bot is missing [permissions](https://github.com/eyang2020/Kurisu/wiki/Permissions).
+If a command is not working, the bot may be missing [permissions](https://github.com/eyang2020/Kurisu/wiki/Permissions).
 
 See the [quick start](https://github.com/eyang2020/Kurisu/wiki/Quick-Start) to get started.
+
+* General 
+* Anime
+* Memes
+* Economy
+* Casino
+* Karuta
+* osu!
+* Ascii Art
+* Misc
+
 ## General
 * `help` shows a full list of Kurisu's commands
 * `help [command]` shows more info for `command`
 ## Anime
-* `anime`
+* `anime [anime]` get information about `anime` from AniList & MyAnimeList
+<img src="https://imgur.com/sk3FqfR.png" width="500px"/>
+<br/><br/>
+<img src="https://imgur.com/M4OsTQX.png" width="500px"/>
+
 * `waifu`
 `cry`
 `smug`
@@ -17,7 +32,7 @@ See the [quick start](https://github.com/eyang2020/Kurisu/wiki/Quick-Start) to g
 `nom`
 `dance`
 `cringe`
-`bully`
+* `bully`
 `cuddle`
 `hug`
 `kiss`
@@ -28,23 +43,26 @@ See the [quick start](https://github.com/eyang2020/Kurisu/wiki/Quick-Start) to g
 `wave`
 
 ## Memes
-* `animeme`
+* `animeme` retrieve an anime-meme from Reddit
+<img src="https://imgur.com/EHF5mGP.png" width="300px"/>
 
 ## Economy 
-* `daily` 
-* `balance`
+* `daily` collect daily amount of upa (virtual currency of Kurisu)
+* `balance` check your current amount of upa
 
 ## Casino
-* `blackjack`
+* `blackjack [bet]` starts a game of BlackJack with Kurisu with a bet of `bet` upa
+<img src="https://imgur.com/kmwAYGE.png" width="300px"/>
 
 ## Karuta
-* `stats` 
-* `serverdropadd` 
-* `serverdropremove`
+* `stats` shows Karuta-related statistics for the entire server
+* `serverdropadd` turn on notifications for server drops
+* `serverdropremove` turn off notifications for server drops
 
 ## osu!
-* osu
-* setprofile
+* `setprofile [username]` set your osu! profile (required to use `osu` command)
+* `osu` shows your osu! statistics
+<img src="https://imgur.com/9VdzEUy.png" width="500px"/>
 
 ## Ascii Art
 * `02`
@@ -53,7 +71,7 @@ See the [quick start](https://github.com/eyang2020/Kurisu/wiki/Quick-Start) to g
 `ayaya`
 `pog`
 `uwu`
-`sus`
+`sus` displays ascii art
 * `eject [user]` shows `user` being ejected in [Among Us](https://en.wikipedia.org/wiki/Among_Us). If no user is specified, you will be ejected
 
 ## Misc
