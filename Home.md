@@ -1,6 +1,6 @@
 Welcome to the Kurisu wiki!
 
-Pages
+## Pages
 
 * [Quick Start](https://github.com/eyang2020/Kurisu/wiki/Quick-Start)
 * [Commands](https://github.com/eyang2020/Kurisu/wiki/Commands)
