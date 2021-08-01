@@ -48,7 +48,7 @@ See the [quick start](https://github.com/eyang2020/Kurisu/wiki/Quick-Start) to g
 <img src="https://imgur.com/EHF5mGP.png" width="300px"/>
 
 ## Economy<a name="economy"></a>
-* `daily` collect daily amount of upa (virtual currency of Kurisu)
+* `daily` collect daily amount of upa (virtual currency of Kurisu). each collection contains a random amount of upa ranging from 500 to 1000. on each invocation, there is a 5% chance to receive a metal upa which rewards a bonus 500 upa. there is a 24 hour cooldown between successful invocations
 * `balance` check your current amount of upa
 
 ## Casino<a name="casino"></a>
