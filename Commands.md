@@ -4,8 +4,6 @@ When invoking a command, do not include the brackets `[]`.
 
 If a command is not working, the bot may be missing [permissions](https://github.com/eyang2020/Kurisu/wiki/Permissions).
 
-See the [quick start](https://github.com/eyang2020/Kurisu/wiki/Quick-Start) to get started.
-
 * [General](#general)
 * [Anime](#anime)
 * [Memes](#memes)
