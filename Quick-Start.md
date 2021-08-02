@@ -1,1 +1,0 @@
-Hello! Thank you for inviting Kurisu to your server!
