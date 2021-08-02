@@ -74,7 +74,7 @@ Kurisu further enhances Karuta gameplay by providing the following features:
 Kurisu will ping you upon a drop due to server activity.
 Use `serverdropadd` and `serverdropremove` depending on whether you wish to be pinged or not
 
-<img src="https://imgur.com/NIOx9LV.png" width="400px"/>
+<img src="https://imgur.com/NIOx9LV.png" width="500px"/>
 <br/><br/>
 
 *this feature is server-specific*
