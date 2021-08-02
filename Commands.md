@@ -70,17 +70,23 @@ Kurisu further enhances Karuta gameplay by providing the following features:
 <br/><br/>
 
 * Server Drop Notifier
-<img src="https://imgur.com/xMNIVMd.png" width="400px"/>
-<br/><br/>
 
 Kurisu will ping you upon a drop due to server activity.
 Use `serverdropadd` and `serverdropremove` depending on whether you wish to be pinged or not
 
-*this feature is server-specific*
+<img src="https://imgur.com/NIOx9LV.png" width="400px"/>
 <br/><br/>
 
+*this feature is server-specific*
+
 * Pog Drop System
-<img src="https://imgur.com/xMNIVMd.png" width="400px"/>
+
+To record a **pog drop**, react to the drop message with '⭐' .
+Kurisu will look for a text-channel named '**pog-drops**' to record the drop in.
+
+<img src="https://imgur.com/Y4PoVyz.png" width="500px"/>
+<br/><br/>
+<img src="https://imgur.com/ooLoqgn.png" width="500px"/>
 
 *these events are not associated with any commands and will be invoked when certain conditions are met*
 
